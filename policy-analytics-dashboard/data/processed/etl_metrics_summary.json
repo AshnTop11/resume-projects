@@ -1,0 +1,20 @@
+{
+  "audit": {
+    "raw_rows": 5585,
+    "duplicates_removed": 75,
+    "null_claims_imputed": 50,
+    "invalid_rows_dropped": 12,
+    "clean_rows": 5498
+  },
+  "clean_policies": 5498,
+  "unique_customers": 2931,
+  "unique_agents": 40,
+  "active_policies": 1603,
+  "expired_policies": 3895,
+  "renewed_policies": 2566,
+  "total_premium": 12897587.49,
+  "total_sum_assured": 1629547900.0,
+  "total_approved_claims": 2777552.97,
+  "overall_claim_ratio_pct": 21.54,
+  "overall_renewal_rate_pct": 65.88
+}
